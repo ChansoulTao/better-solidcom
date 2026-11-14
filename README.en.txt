@@ -1,4 +1,6 @@
-Better Solidcom 0.5.0 (build 9)
+Better Solidcom 0.5.3 (build 12)
+
+Air checks the official Mac and Windows downloads separately. After a completed check with no available update, the app shows “Firmware is up to date.” A check that could not finish is reported separately.
 Firmware updates and version verification for Solidcom C1, C1 Pro and C1 Air.
 
 Getting started
@@ -17,6 +19,6 @@ Changing the headset role
 In Details, choose the target role and confirm a C1 or C1 Pro Main/Remote conversion. It writes matched MCU and RTX firmware through the official engine. Keep the headset powered and connected while writing. The app checks the model, role and both versions after reconnecting. You may need to pair the headset again. C1 Air role conversion is unavailable.
 
 Test scope and diagnostics
-This release adds the language selector and does not claim a new physical headset flash or RF test. Automated checks and earlier simulated bridge tests do not establish pairing or radio performance. A previous C1 H002 role conversion was followed by an identity and version readback; other directions, hardware variants and C1 Pro conversions have not been validated on hardware.
+The interface includes a language selector. This release has no new physical headset flash or RF test results. Automated checks and earlier simulated bridge tests do not establish pairing or radio performance. A previous C1 H002 role conversion was followed by an identity and version readback; other directions, hardware variants and C1 Pro conversions have not been validated on hardware.
 
 Firmware cache and private logs are stored in ~/Library/Application Support/Better Solidcom/. Open Details to find the session diagnostics. Check raw logs for device information before sharing them.
