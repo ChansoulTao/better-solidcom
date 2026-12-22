@@ -1,3 +1,22 @@
+C1 Air · Beta70 Voice (unofficial prerelease)
+
+Download Beta70 one-click installer · macOS DMG, 4.2 MB: https://github.com/ChansoulTao/better-solidcom/releases/download/air-beta70/Better-Solidcom-Air-Beta70-macOS-Online.dmg · Release notes and checksum: https://github.com/ChansoulTao/better-solidcom/releases/tag/air-beta70
+
+C1 Air remote i5805-PU / H000 only. Supported starting MCU/RTX versions: stock .00/.56 or Beta69 .23/.69. Target: V4.0.5.23 / V0.0.2.70. Stop if versions are zero or do not match. Do not install on a master headset or any other model.
+
+- Two saved masters: Pair each separately. Hold both volume buttons for about 1.2 seconds, then release to switch. Only one master is active at a time.
+- Audio cues: Spoken A/B labels when switching, Pause for mute and Coin for unmute.
+- Experimental SE Pro support: Switch between C1 and SE Pro. Two-way audio may take another 3–4 seconds after the SE Pro beep. No automatic region switching.
+
+One-click installation
+
+1. Open the DMG and launch the app. It downloads and verifies about 45 MB of vendor components on first launch. No separate updater needed. Retry from the Air menu if necessary. Requires macOS 13+ and Rosetta 2 on Apple silicon. The app is not notarized.
+2. Turn off masters and quit other updaters. Remove the headset, charge above 50%, power it on and connect just one Air directly via USB. Check both versions, click the write button and confirm Write firmware.
+3. Keep power and USB connected until the app reports success and reads back the target versions. Disconnect, restart and test two-way audio and mute at low volume. Do not repeat the flash if the result is unclear.
+
+> Risk: Online assembly was tested, but flashing and rollback with this DMG were not hardware-tested. Pairing loss, noise or boot failure are possible. Stock restore from the Air menu does not restore the two additional voice sectors.
+
+----------------------------------------
 Better Solidcom 0.5.3 (build 12)
 
 Air checks the official Mac and Windows downloads separately. After a completed check with no available update, the app shows “Firmware is up to date.” A check that could not finish is reported separately.
