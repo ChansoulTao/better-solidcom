@@ -1,3 +1,21 @@
+0.8.0 全功能管理版 · macOS 预发布
+
+直接下载 0.8.0 DMG（4.84 MB）: https://github.com/ChansoulTao/better-solidcom/releases/download/v0.8.0/Better-Solidcom-0.8.0-macOS.dmg · 版本说明与 SHA-256: https://github.com/ChansoulTao/better-solidcom/releases/tag/v0.8.0
+
+支持 Solidcom C1、C1 Pro 和 C1 Air。只需下载一个 DMG，无需另装原厂升级器或 Beta70 独立版。连接耳机不会自动刷机。
+
+使用步骤
+
+1. 打开应用。 打开 DMG，启动 Better Solidcom。首次联网自动准备 Air 组件（约 45 MB）；首次识别 C1 或 C1 Pro 时按型号下载组件（各约 80 MB）。校验后自动缓存。
+2. 连接耳机。 将一只已开机的耳机用 USB 数据线直连 Mac，在「设备概览」核对型号、角色和 MCU / RTX 版本。窗口顶部可切换中英文。
+3. 选择功能。「固件管理」可检查官方更新、为兼容的 C1 / C1 Pro 转换主从角色，或为符合条件的 Air 安装 Beta70、恢复原厂。检查 Air 官方更新时会向厂商发送设备序列号。
+4. 调整音频或地区。 支持的 Air 连上主机并进入 TALK 后，可在「音频设置」调整麦克风增益和返听。提示音仅在 Mac 试听。「地区设置」按机型支持读取、修改或单次 USB 同步，不支持脱机自动跟随。
+
+写入前请摘下耳机，确保电量过半，关闭其他升级软件和其他主机。核对目标版本再确认，保持供电和 USB 连接，直到读回目标版本。安装 Beta70 前请阅读下方的机型和回退限制。
+
+需要 macOS 13 或更高版本；Apple 芯片需 Rosetta 2。应用未经 Apple 公证。0.8.0 已通过离线测试和联网组装验证，尚未实机验证刷写、主从转换或回退。
+
+----------------------------------------
 C1 Air · Beta70 Voice（非官方预发布）
 
 下载 Beta70 一键升级包 · macOS DMG，4.2 MB: https://github.com/ChansoulTao/better-solidcom/releases/download/air-beta70/Better-Solidcom-Air-Beta70-macOS-Online.dmg · 版本说明与校验值: https://github.com/ChansoulTao/better-solidcom/releases/tag/air-beta70

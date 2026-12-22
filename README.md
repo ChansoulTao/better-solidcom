@@ -1,8 +1,48 @@
 # Better Solidcom
 
-[中文](#中文) · [English](#english) · [通用工具 / Stable utility](#stable)
+[中文](#中文) · [English](#english) · [Beta70 独立版 / Standalone](#beta70) · [0.5.3 稳定版 / Stable](#stable)
 
 <a id="中文"></a>
+
+## 0.8.0 全功能管理版 · macOS 预发布
+
+**[直接下载 0.8.0 DMG（4.84 MB）](https://github.com/ChansoulTao/better-solidcom/releases/download/v0.8.0/Better-Solidcom-0.8.0-macOS.dmg)** · [版本说明与 SHA-256](https://github.com/ChansoulTao/better-solidcom/releases/tag/v0.8.0)
+
+支持 Solidcom C1、C1 Pro 和 C1 Air。只需下载一个 DMG，**无需另装原厂升级器或 Beta70 独立版**。连接耳机不会自动刷机。
+
+### 使用步骤
+
+1. **打开应用。** 打开 DMG，启动 Better Solidcom。首次联网自动准备 Air 组件（约 45 MB）；首次识别 C1 或 C1 Pro 时按型号下载组件（各约 80 MB）。校验后自动缓存。
+2. **连接耳机。** 将一只已开机的耳机用 USB 数据线直连 Mac，在「设备概览」核对型号、角色和 MCU / RTX 版本。窗口顶部可切换中英文。
+3. **选择功能。**「固件管理」可检查官方更新、为兼容的 C1 / C1 Pro 转换主从角色，或为符合条件的 Air 安装 Beta70、恢复原厂。检查 Air 官方更新时会向厂商发送设备序列号。
+4. **调整音频或地区。** 支持的 Air 连上主机并进入 TALK 后，可在「音频设置」调整麦克风增益和返听。提示音仅在 Mac 试听。「地区设置」按机型支持读取、修改或单次 USB 同步，不支持脱机自动跟随。
+
+**写入前**请摘下耳机，确保电量过半，关闭其他升级软件和其他主机。核对目标版本再确认，保持供电和 USB 连接，直到读回目标版本。安装 Beta70 前请阅读下方的机型和回退限制。
+
+需要 macOS 13 或更高版本；Apple 芯片需 Rosetta 2。应用未经 Apple 公证。0.8.0 已通过离线测试和联网组装验证，尚未实机验证刷写、主从转换或回退。
+
+<a id="english"></a>
+
+## 0.8.0 Full Manager · macOS prerelease
+
+**[Download the 0.8.0 DMG directly (4.84 MB)](https://github.com/ChansoulTao/better-solidcom/releases/download/v0.8.0/Better-Solidcom-0.8.0-macOS.dmg)** · [Release notes and SHA-256](https://github.com/ChansoulTao/better-solidcom/releases/tag/v0.8.0)
+
+For Solidcom C1, C1 Pro and C1 Air. **One DMG is enough.** You don’t need a separate vendor updater or the standalone Beta70 installer. Connecting a headset does not start a firmware write.
+
+### Getting started
+
+1. **Launch the app.** Open the DMG and run Better Solidcom. First launch downloads Air components (~45 MB). C1 and C1 Pro components download when each model is first detected (~80 MB each). The app verifies and caches the files.
+2. **Connect one powered headset** directly to your Mac with a USB data cable. Check the model, role and MCU / RTX versions in **Overview**. Use the language selector at the top to switch to English.
+3. **Choose a task in Firmware.** Check for official updates, change roles on supported C1 / C1 Pro models, or install Beta70 or restore stock firmware on eligible Air remotes. Checking for official Air updates sends the device serial number to the vendor.
+4. **Adjust Audio or Region.** On supported Air builds, connect to a master and enter TALK to adjust microphone gain and sidetone. Sound previews play only on your Mac. Region options vary by model and include reading, changing or syncing once over USB. There is no automatic region switching away from the Mac.
+
+**Before writing**, remove the headset, charge above 50%, quit other updaters and turn off other masters. Confirm the target versions. Keep power and USB connected until the app reads back those versions. See the Beta70 compatibility and rollback limits below before installing it.
+
+Requires macOS 13+ and Rosetta 2 on Apple silicon. Not notarized by Apple. Version 0.8.0 passed offline tests and online assembly checks. Hardware flashing, role changes and rollback have not been tested with this version.
+
+---
+
+<a id="beta70"></a>
 
 ## C1 Air · Beta70 Voice（非官方预发布）
 
@@ -21,8 +61,6 @@
 3. 保持供电和 USB 连接，等升级成功并读回目标版本，再拔线重启，低音量测试双向通话和静音。若结果不明，不要重复刷写。
 
 > **风险**：这个 DMG 已验证联网组装，尚未实机验证刷写或回退。可能丢失配对、出现杂音或无法启动。Air 菜单中的原厂恢复不会还原额外覆写的两个语音扇区。
-
-<a id="english"></a>
 
 ## C1 Air · Beta70 Voice (unofficial prerelease)
 

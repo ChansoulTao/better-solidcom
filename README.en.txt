@@ -1,3 +1,21 @@
+0.8.0 Full Manager · macOS prerelease
+
+Download the 0.8.0 DMG directly (4.84 MB): https://github.com/ChansoulTao/better-solidcom/releases/download/v0.8.0/Better-Solidcom-0.8.0-macOS.dmg · Release notes and SHA-256: https://github.com/ChansoulTao/better-solidcom/releases/tag/v0.8.0
+
+For Solidcom C1, C1 Pro and C1 Air. One DMG is enough. You don’t need a separate vendor updater or the standalone Beta70 installer. Connecting a headset does not start a firmware write.
+
+Getting started
+
+1. Launch the app. Open the DMG and run Better Solidcom. First launch downloads Air components (~45 MB). C1 and C1 Pro components download when each model is first detected (~80 MB each). The app verifies and caches the files.
+2. Connect one powered headset directly to your Mac with a USB data cable. Check the model, role and MCU / RTX versions in Overview. Use the language selector at the top to switch to English.
+3. Choose a task in Firmware. Check for official updates, change roles on supported C1 / C1 Pro models, or install Beta70 or restore stock firmware on eligible Air remotes. Checking for official Air updates sends the device serial number to the vendor.
+4. Adjust Audio or Region. On supported Air builds, connect to a master and enter TALK to adjust microphone gain and sidetone. Sound previews play only on your Mac. Region options vary by model and include reading, changing or syncing once over USB. There is no automatic region switching away from the Mac.
+
+Before writing, remove the headset, charge above 50%, quit other updaters and turn off other masters. Confirm the target versions. Keep power and USB connected until the app reads back those versions. See the Beta70 compatibility and rollback limits below before installing it.
+
+Requires macOS 13+ and Rosetta 2 on Apple silicon. Not notarized by Apple. Version 0.8.0 passed offline tests and online assembly checks. Hardware flashing, role changes and rollback have not been tested with this version.
+
+----------------------------------------
 C1 Air · Beta70 Voice (unofficial prerelease)
 
 Download Beta70 one-click installer · macOS DMG, 4.2 MB: https://github.com/ChansoulTao/better-solidcom/releases/download/air-beta70/Better-Solidcom-Air-Beta70-macOS-Online.dmg · Release notes and checksum: https://github.com/ChansoulTao/better-solidcom/releases/tag/air-beta70
