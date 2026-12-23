@@ -10,6 +10,23 @@
 
 支持 Solidcom C1、C1 Pro 和 C1 Air。只需下载一个 DMG，**无需另装原厂升级器或 Beta70 独立版**。连接耳机不会自动刷机。
 
+### 功能介绍
+
+**0.8.0 是 Mac 管理软件，Beta70 是可选的 Air 耳机固件。** 查看设备、调节兼容版本的音量或检查官方更新，都不要求先安装 Beta70。
+
+| 页面 | 能做什么 |
+| --- | --- |
+| 设备概览 | 通过 USB 识别耳机，查看型号、角色、硬件版本和 MCU / RTX 版本。连接多台时可选择设备，诊断详情单独查看。 |
+| 固件管理 | 在线检查官方固件，查看写入进度，重连后核对版本。兼容的 C1 / C1 Pro 可转换主从角色。符合条件的 Air 可单独选择 Beta70 或恢复原厂。 |
+| 音频设置 | 对支持的 Air，分别调整「别人听到我的声音」（麦克风增益）和「我听到自己的声音」（返听），也可关闭返听。提示音试听及试听音量只作用于 Mac。 |
+| 地区设置 | 按机型读取或设置地区；支持的 Air 可通过 USB 从主机或参考从机同步一次。能回读时会核对设置。请使用当地允许的地区。 |
+
+### 可选固件：Air Beta70 Voice
+
+- **两台主机，轮流切换。** 配对时按主机身份学习音频格式，设计为换电池后仍保留。两个位置都满后，新配对轮流替换旧登记。按住音量＋和−约 1.2 秒再松开，切换时会听到 A 或 B 真人报号。一次只能与一台主机通话。
+- **实验性 SE Pro 兼容。** Air 根据已配对主机选择音频格式。切换提示音会等待本地收发音频开始处理，但不代表对方已能通话。切到 SE Pro 后可能还需等 3–4 秒。
+- **提示音。** 静音为 Pause，解除静音为 Coin。另有复古游戏风格开机音，部分启动场景可能听不到。
+
 ### 使用步骤
 
 1. **打开应用。** 打开 DMG，启动 Better Solidcom。首次联网自动准备 Air 组件（约 45 MB）；首次识别 C1 或 C1 Pro 时按型号下载组件（各约 80 MB）。校验后自动缓存。
@@ -28,6 +45,23 @@
 **[Download the 0.8.0 DMG directly (4.84 MB)](https://github.com/ChansoulTao/better-solidcom/releases/download/v0.8.0/Better-Solidcom-0.8.0-macOS.dmg)** · [Release notes and SHA-256](https://github.com/ChansoulTao/better-solidcom/releases/tag/v0.8.0)
 
 For Solidcom C1, C1 Pro and C1 Air. **One DMG is enough.** You don’t need a separate vendor updater or the standalone Beta70 installer. Connecting a headset does not start a firmware write.
+
+### Features
+
+**0.8.0 is the Mac manager. Beta70 is optional firmware for the Air headset.** You can inspect a headset, adjust audio on supported builds and check for official updates without installing Beta70.
+
+| Page | What you can do |
+| --- | --- |
+| Overview | Identify a headset over USB, select among connected devices and inspect the model, role, hardware revision, MCU / RTX versions and diagnostics. |
+| Firmware | Check for official updates, monitor progress and verify versions after reconnection. Change roles on compatible C1 / C1 Pro headsets. Eligible Air remotes also offer Beta70 and stock restore. |
+| Audio | On supported Air builds, adjust what others hear (microphone gain) separately from what you hear of yourself (sidetone), or turn sidetone off. Sound previews and preview volume affect the Mac only. |
+| Region | Read or set the region where supported. Sync a compatible Air once over USB from a master or reference remote. The app checks the result when readback is available. Use only regions permitted at your location. |
+
+### Optional firmware: Air Beta70 Voice
+
+- **Two saved masters, one active at a time.** Air learns the audio format for each master during pairing. Records are designed to survive battery changes. Once both slots are full, new pairings replace them in turn. Hold both volume buttons for about 1.2 seconds and release to switch. A spoken A or B identifies the slot.
+- **Experimental SE Pro support.** Air selects the stored audio format for the paired master. The beep waits for local transmit and receive processing, not confirmation from the other headset. Two-way audio on SE Pro may take another 3–4 seconds.
+- **Sound cues.** Pause signals mute and Coin signals unmute. A retro game-style startup sound may not play on every boot.
 
 ### Getting started
 

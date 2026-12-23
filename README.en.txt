@@ -4,6 +4,21 @@ Download the 0.8.0 DMG directly (4.84 MB): https://github.com/ChansoulTao/better
 
 For Solidcom C1, C1 Pro and C1 Air. One DMG is enough. You don’t need a separate vendor updater or the standalone Beta70 installer. Connecting a headset does not start a firmware write.
 
+Features
+
+0.8.0 is the Mac manager. Beta70 is optional firmware for the Air headset. You can inspect a headset, adjust audio on supported builds and check for official updates without installing Beta70.
+
+- Overview — Identify a headset over USB, select among connected devices and inspect the model, role, hardware revision, MCU / RTX versions and diagnostics.
+- Firmware — Check for official updates, monitor progress and verify versions after reconnection. Change roles on compatible C1 / C1 Pro headsets. Eligible Air remotes also offer Beta70 and stock restore.
+- Audio — On supported Air builds, adjust what others hear (microphone gain) separately from what you hear of yourself (sidetone), or turn sidetone off. Sound previews and preview volume affect the Mac only.
+- Region — Read or set the region where supported. Sync a compatible Air once over USB from a master or reference remote. The app checks the result when readback is available. Use only regions permitted at your location.
+
+Optional firmware: Air Beta70 Voice
+
+- Two saved masters, one active at a time. Air learns the audio format for each master during pairing. Records are designed to survive battery changes. Once both slots are full, new pairings replace them in turn. Hold both volume buttons for about 1.2 seconds and release to switch. A spoken A or B identifies the slot.
+- Experimental SE Pro support. Air selects the stored audio format for the paired master. The beep waits for local transmit and receive processing, not confirmation from the other headset. Two-way audio on SE Pro may take another 3–4 seconds.
+- Sound cues. Pause signals mute and Coin signals unmute. A retro game-style startup sound may not play on every boot.
+
 Getting started
 
 1. Launch the app. Open the DMG and run Better Solidcom. First launch downloads Air components (~45 MB). C1 and C1 Pro components download when each model is first detected (~80 MB each). The app verifies and caches the files.
