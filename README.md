@@ -1,30 +1,32 @@
 # Better Solidcom
 
-## Better Solidcom 0.9.0 · macOS 预发布 / Prerelease
+## Better Solidcom 0.9.1 · macOS 预发布 / Prerelease
 
-**[直接下载 0.9.0 DMG / Download for Mac](https://github.com/ChansoulTao/better-solidcom/releases/download/v0.9.0/Better-Solidcom-0.9.0-macOS.dmg)** · [Release notes / 发布说明](https://github.com/ChansoulTao/better-solidcom/releases/tag/v0.9.0)
+**[直接下载 0.9.1 DMG / Download for Mac](https://github.com/ChansoulTao/better-solidcom/releases/download/v0.9.1/Better-Solidcom-0.9.1-macOS.dmg)** · [Release notes / 发布说明](https://github.com/ChansoulTao/better-solidcom/releases/tag/v0.9.1)
 
 macOS 13+ · Intel / Apple Silicon (Rosetta 2) · 未经 Apple 公证 / Not notarized
 
 ### 中文 · C1 Air 电量与提醒
 
+- **0.9.1 新增：** 在「设备概览」的 MCU / RTX 版本旁直接查看电池图标、电量百分比和电压。点击「电量与 ntfy 设置」即可配置提醒，不必在 Mac 菜单栏找图标。
 - 菜单栏显示电量百分比，点开可看电压。USB 连接时每 30 秒刷新，关闭主窗口后继续监控。
 - 电量达到 98% 或降到设定阈值（默认 20%，可调 1–90%）时发送 Mac 通知。可选 ntfy 手机推送，支持测试和首次导入旧版主题及开关。
 - 升级时暂停监控，版本核对成功且串口释放后自动恢复。保留原有设备管理、地区、音频和可选 Beta70 功能。
 
-**开始使用：** 退出旧版 Battery Monitor，将 DMG 内的应用拖到「应用程序」，打开并允许通知。用 USB 接入已开机的 Air，点菜单栏 **Air → 电量与 ntfy 提醒**。手机订阅相同的私人主题，点「保存并测试」。无需刷机。
+**开始使用：** 退出旧版 Battery Monitor，将 DMG 内的应用拖到「应用程序」，打开并允许通知。用 USB 接入已开机的 Air，点 **设备概览 → 电量与 ntfy 设置**。手机订阅相同的私人主题，点「保存并测试」。无需刷机。
 
 ### English · C1 Air battery alerts
 
+- **New in 0.9.1:** Overview now shows the battery icon, percentage and voltage next to the MCU / RTX versions. Select **Battery & ntfy** there to configure alerts without using the Mac menu bar.
 - See battery percentage in the menu bar and voltage in its menu. USB readings refresh every 30 seconds, even with the main window closed.
 - Get Mac alerts at 98% and at your low threshold (20% by default, adjustable from 1–90%). Optional ntfy alerts include a test button and one-time import of the old monitor’s topic and toggle.
 - Monitoring pauses during updates and resumes after successful verification and port release. Device management, region and audio controls, and optional Beta70 remain available.
 
-**Get started:** Quit the old Battery Monitor, drag the app from the DMG to Applications, launch it and allow notifications. Connect a powered-on Air over USB. Open **Air → Battery & ntfy**. Subscribe to the same private topic on your phone and select **Save & test**. No firmware update required.
+**Get started:** Quit the old Battery Monitor, drag the app from the DMG to Applications, launch it and allow notifications. Connect a powered-on Air over USB. Open **Overview → Battery & ntfy**. Subscribe to the same private topic on your phone and select **Save & test**. No firmware update required.
 
 **验证 / Validation:** 22 组离线测试通过，尚未实测 USB 电量、推送或刷机。22 offline suites passed. USB battery readings, notification delivery and flashing have not been verified on hardware with this build.
 
-SHA-256: `dc4aa48631d98ca07678e3840106f23549736074e6cabe70b3ba5f38b3df5277`
+SHA-256: `f5dafe4c8342c5cd65437f3c9ea8af635f28607829a6839809c33cb786cbb589`
 
 ---
 
